@@ -1,26 +1,16 @@
 ---
 import Layout from "../layouts/layout.astro";
+
+const email = "andrew@jazbec.me";
 ---
 
 <Layout>
-    <div
-        style={{
-            textAlign: "center",
-        }}
-    >
-        <h1
-            style={{
-                fontSize: "1.5rem",
-                fontWeight: 600,
-            }}
-        >
-            Andrew Jazbec
-        </h1>
-        <a
-            href="mailto:andrew@jazbec.io"
-            style={{
-                fontSize: "1.25rem",
-            }}>email</a
-        >
-    </div>
+  <h1>andrew jazbec</h1>
+  <a href={`mailto:${email}`}>{email}</a>
 </Layout>
+
+<style>
+  a {
+    text-underline-offset: 0.2em;
+  }
+</style>
